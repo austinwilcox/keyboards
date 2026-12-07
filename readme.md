@@ -62,7 +62,7 @@ Personal keyboard configurations and handwired build firmware. Each board lives 
 
 ![Void40](assets/IMG_8102.jpeg)
 
-- This is the very first board I handwired/3d printed. The board pictured above is my second version that I created, I experimented with the first so much that I ended up breaking it. This was how I learned how to handwire boards, a whole lot of trial and error went into this. So as an homage to that original board that I created I printed a new one and wired this one up with the addition of a rotary encoder in the top left of the board. This board uses mainly a Miryoku style layout, though occasionally I use the left most and right most columns for things.
+- This is the very first board I handwired/3d printed. The board pictured above is my second version that I created (as you can tell I just used extra keycaps that I had lying around for this build), I experimented with the first so much that I ended up breaking it. This was how I learned how to handwire boards, a whole lot of trial and error went into this. So as an homage to that original board that I created I printed a new one and wired this one up with the addition of a rotary encoder in the top left of the board. This board uses mainly a Miryoku style layout, though occasionally I use the left most and right most columns for things.
 - atmega32u4 / caterina. The original handwired board; controller is currently busted, so flashing is mostly an academic exercise until I rebuild it. Vanilla QMK with the `colemak_dh_grid` keymap.
 - Build: `make void40`. Flash: `make void40-flash`.
 - Switches: Glorious Panda. 3D-printed case.
